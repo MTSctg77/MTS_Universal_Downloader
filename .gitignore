@@ -1,0 +1,11 @@
+/build/
+/dist/
+/Output/
+/data/
+/android_app/.buildozer/
+/android_app/bin/*
+!/android_app/bin/*.apk
+/android_app/.venv/
+__pycache__/
+*.py[cod]
+*.session
